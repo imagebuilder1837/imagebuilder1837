@@ -51,10 +51,10 @@ Work at most one child issue per session.
 
 1. **Orient**: read the map body and list open children. Pick the user-named child or propose the highest-leverage unclaimed child.
 2. **Claim and load**: claim the child before starting work. Load every skill and reference in `## Notes`; zoom into closed children only on demand.
-3. **Execute**: work the child using the mounted domain skill. If context crowds before finishing, stop at a clean checkpoint, post a concise resume comment on the child, and leave it open.
+3. **Execute**: work the child using the mounted domain skill. If context crowds before finishing, stop at a clean checkpoint, post a concise resume comment on the child, release the claim and leave it open for resumption.
 4. **Reconcile and close**: once the child is resolved, evaluate the result against `## Destination`, `## Not yet specified`, and the mounted skill's stopping line:
    - Admit newly unlocked fog items only when within this map's phase/stopping boundary and prerequisites are settled now.
-   - Revise, merge, or retire children whose premises changed. Mark superseded resolutions in Done so far and link their replacements.
+   - Revise, merge, retire, or return children to the fog when their premises changed.
    - Classify newly surfaced blind spots (actionable now → candidate child; downstream → fog; outside scope → `Out of scope`).
    Present the child resolution summary and proposed map updates (or completion verdict) for human confirmation. After confirmation, post the resolution comment, close the child, append a one-line gist + link to `## Done so far`, and apply the confirmed map updates.
 
