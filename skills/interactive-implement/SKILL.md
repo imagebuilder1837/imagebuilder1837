@@ -33,14 +33,6 @@ Split newly agreed implementation choices by impact:
 - Keep permanent automated tests lean and focused on lasting behavioral regressions; skip automated tests for presentation-oriented UI (left for human runtime acceptance).
 - **Done when**: agreed scope is implemented, existing checks/builds pass, newly settled decisions are preserved (Decision Record comment or code comment), and any UI changes are ready for human runtime verification.
 
-## Escalate when context crowds
-
-When remaining work exceeds the current session, follow **authority before progress**:
-
-1. Stop at a clean checkpoint and append any newly settled behavioral decisions.
-2. If no Decision Record exists yet, suggest running `/record-decisions` in the current session while planning context is live.
-3. Suggest escalating to an implementation `/frontier-map` anchored at the current checkpoint (suggest `/handoff` first if context is already crowded).
-
 ## Slicing work packages (for implementation maps)
 
 When charting or reconciling an implementation `frontier-map`:

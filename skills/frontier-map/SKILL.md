@@ -41,7 +41,7 @@ A domain-agnostic guide rope for work that exceeds one agent session: one low-re
 
 ## Mode 1: Chart a map
 
-1. Establish `Destination`, phase, and `## Notes`. Load the phase's domain skill (`design-direction` or `interactive-implement`) for its slicing criteria. When starting mid-work from an existing checkpoint, record completed progress under `## Done so far`.
+1. Establish `Destination`, phase, and `## Notes`. For an implementation map, require an existing Decision Record; if absent, stop and ask the user to run `/record-decisions` first. Load the phase's domain skill (`design-direction` or `interactive-implement`) for its slicing criteria. When starting mid-work from an existing checkpoint, record completed progress under `## Done so far`.
 2. Identify only the immediate actionable child issues and capture remaining in-scope areas in `## Not yet specified`.
 3. Present the proposed map and immediate children for user confirmation, then publish the map and link its direct children on the issue tracker. Stop after charting unless the user asks to start a child immediately.
 
@@ -54,7 +54,7 @@ Work at most one child issue per session.
 3. **Execute**: work the child using the mounted domain skill. If context crowds before finishing, stop at a clean checkpoint, post a concise resume comment on the child, and leave it open.
 4. **Reconcile and close**: once the child is resolved, evaluate the result against `## Destination`, `## Not yet specified`, and the mounted skill's stopping line:
    - Admit newly unlocked fog items only when within this map's phase/stopping boundary and prerequisites are settled now.
-   - Revisit children whose premises changed, including resolved ones that require revision or supersession.
+   - Revise, merge, or retire children whose premises changed. Mark superseded resolutions in Done so far and link their replacements.
    - Classify newly surfaced blind spots (actionable now → candidate child; downstream → fog; outside scope → `Out of scope`).
    Present the child resolution summary and proposed map updates (or completion verdict) for human confirmation. After confirmation, post the resolution comment, close the child, append a one-line gist + link to `## Done so far`, and apply the confirmed map updates.
 
