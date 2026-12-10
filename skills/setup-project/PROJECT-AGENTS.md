@@ -1,6 +1,6 @@
 ## Documentation
 
-Create these lazily when actual knowledge exists:
+Read and maintain relevant documentation as its knowledge is used or changed. Create files when actual knowledge exists:
 
 - `README.md`: modify only when explicitly requested by the user.
 - `docs/user/`: extended user documentation beyond `README.md`.

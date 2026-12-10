@@ -54,7 +54,7 @@ Work at most one child issue per session.
 3. **Execute**: work the child using the mounted domain skill. If context crowds before finishing, stop at a clean checkpoint, post a concise resume comment on the child, and leave it open.
 4. **Reconcile and close**: once the child is resolved, evaluate the result against `## Destination`, `## Not yet specified`, and the mounted skill's stopping line:
    - Admit newly unlocked fog items only when within this map's phase/stopping boundary and prerequisites are settled now.
-   - Flag open children whose premises changed for revision, merging, or closure.
+   - Revisit children whose premises changed, including resolved ones that require revision or supersession.
    - Classify newly surfaced blind spots (actionable now → candidate child; downstream → fog; outside scope → `Out of scope`).
    Present the child resolution summary and proposed map updates (or completion verdict) for human confirmation. After confirmation, post the resolution comment, close the child, append a one-line gist + link to `## Done so far`, and apply the confirmed map updates.
 
