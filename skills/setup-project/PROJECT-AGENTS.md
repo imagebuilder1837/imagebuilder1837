@@ -11,4 +11,4 @@ Read and maintain relevant documentation as its knowledge is used or changed. Cr
 
 ## Work Records
 
-Direction decisions and multi-session execution progress live exclusively on the project's issue tracker. Modify it only when explicitly requested by the user or within an authorized skill workflow.
+Change-specific decision records and multi-session execution progress live on the project's issue tracker. Modify it only when explicitly requested by the user or within an authorized skill workflow.
