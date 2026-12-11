@@ -12,7 +12,7 @@ disable-model-invocation: true
 
 - **Scope**: take the feature, flow, or pain point the user named (including seams with adjacent journeys); otherwise cover the whole product across both stable and recently changed user-facing surfaces.
 - **Gather**: rely solely on static inspection of source code and docs. Read the repo's relevant product documentation, glossary, and ADRs in the main session, and dispatch a fresh-context explorer sub-agent to map user-facing surfaces (docs, views/routes, CLI flags, settings and defaults, copy/errors, core journeys) and check `git log` for evolution and drift signals.
-- **Align**: present the distilled philosophy—positioning, mental model, core principles, explicit non-goals, and any doc-vs-reality gaps or drift—and wait for the user to confirm or correct it before entering step 2.
+- **Align**: present the distilled philosophy—positioning, mental model, core principles, explicit non-goals, and any doc-vs-reality gaps, drift, or internal tensions—and wait for the user to confirm or correct it before entering step 2.
 - **Persist current reality**: when confirmed philosophy is missing from or drifts from the repo's product documentation, offer to create or update it (following existing repo layout or project conventions) and invoke `domain-modeling` for newly clarified concepts or terminology. Write only after user confirmation.
 
 ### 2. Audit and write report
@@ -24,14 +24,14 @@ disable-model-invocation: true
 
 ### 3. Persist feedback and hand off
 
-- **Capture rejections and clarifications**: if the user flags a false positive or rejects a finding for a load-bearing reason, offer to record that boundary or non-goal in the repo's product documentation, or invoke `domain-modeling` for clarified terms or an ADR. Write only after user confirmation.
+- **Capture rejections and clarifications**: if the user clarifies a design tension, flags a false positive, or rejects a finding for a load-bearing reason, offer to record that priority, boundary, or non-goal in the repo's product documentation, or invoke `domain-modeling` for clarified terms or an ADR. Write only after user confirmation.
 - **Hand off**: suggest `/design-direction` (referencing the report path) to explore and design whichever findings the user wants to improve.
 
 ## Lenses
 
 Use six orthogonal lenses. **Philosophy & Boundary** is authoritative and overrides the five universal heuristics whenever the product intentionally chooses a different trade-off.
 
-1. **Philosophy & Boundary** _(authoritative)_: whether behavior, defaults, or scope contradict the product's positioning, principles, or explicit non-goals—including drift across docs, history, and current implementation.
+1. **Philosophy & Boundary** _(authoritative)_: whether behavior, defaults, or scope contradict the product's positioning, principles, or explicit non-goals—including drift across docs, history, and current implementation, and concrete cases where two product commitments collide (surface these as design tensions for human clarification).
 2. **Conceptual & Behavioral Consistency**: whether core concepts are crisp and non-overlapping, terminology matches the underlying concept, and rules learned in one context hold in another.
 3. **Journey Coherence**: whether individually reasonable features compose into a smooth end-to-end task with clear feedback and recovery paths, without dead ends.
 4. **Abstraction Leakage**: whether internal implementation details, data structures, or technical constraints leak onto the user.
@@ -56,9 +56,9 @@ Order by recommendation strength: `Strong`, `Worth exploring`.
 
 ### F1: <Short issue title>
 - **Strength & Lens**: `<Strong | Worth exploring>` · `<Philosophy & Boundary | Heuristic: <Lens>>`
-- **Evidence**: `<file paths / user-facing surfaces>`
-- **Problem**: <1–2 sentences on the incoherence and user impact>
-- **Direction**: <1–2 sentences stating improvement direction only>
+- **Evidence**: <code/doc refs and the user-facing behavior they establish>
+- **Problem**: <1–2 sentences: the specific principle/non-goal or colliding commitments (for Philosophy & Boundary), the incoherence, and its user impact>
+- **Direction**: <1–2 sentences stating improvement direction, or the trade-off to clarify, only>
 - **ADR conflict** _(only if applicable)_: <ADR ref and rationale>
 
 ## Top Recommendation
