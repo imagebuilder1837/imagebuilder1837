@@ -11,7 +11,6 @@ Execute agreed designs in partnership with the human: autonomous on facts and ro
 
 - Load design authority: active Decision Record (body and comments) plus approved UI prototype refs when present, or the current conversation's confirmed consensus.
 - When working a `frontier-map` child, take work-package scope from the child issue and design authority solely from the Decision Record.
-- Explore the codebase and relevant repo docs.
 
 ## Implement interactively
 

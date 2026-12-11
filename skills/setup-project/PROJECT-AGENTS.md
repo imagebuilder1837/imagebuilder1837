@@ -2,7 +2,7 @@
 
 Read and maintain relevant documentation as its knowledge is used or changed. Create files when actual knowledge exists:
 
-- `README.md`: user-facing entry point.
+- `README.md`: modify only when explicitly requested by the user.
 - `docs/user/`: extended user documentation beyond `README.md`.
 - `docs/product.md`: product positioning, mental model, design principles, and explicit non-goals.
 - `docs/architecture.md`: overall architecture, module responsibilities, code entry points, and key runtime flows.

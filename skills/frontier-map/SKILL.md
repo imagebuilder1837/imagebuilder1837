@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Frontier Map
 
-A domain-agnostic guide rope for work that exceeds one agent session: one low-resolution **map** issue paired with lightweight **child** issues for only the immediate actionable frontier.
+A guide rope for multi-session exploration or implementation: one low-resolution **map** issue paired with lightweight **child** issues for only the immediate actionable frontier.
 
 ## Invariants
 
